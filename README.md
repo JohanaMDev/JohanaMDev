@@ -1,6 +1,8 @@
-# ⚡ Hola, soy Johana | Java Software Developer & Tech Leader
+<p aling= center>
+<img src ="https://capsule-render.vercel.app/api?type=waving&height=300&color=gradient&text=Fullstack%20Developer%20|%20Tech%20Leader&fontSize=50&fontAlign=50">
+</p>
 
-![Banner](https://capsule-render.vercel.app/render?type=wave&color=00d2ff&height=200&section=header&text=JohanaMDev&fontSize=90&animation=fadeIn&fontAlignY=38)
+# ⚡ Hola, soy Johana | Java Software Developer & Tech Leader
 
 ### 🚀 Sobre mí
 Soy una desarrolladora **Java** autodidacta con una mentalidad orientada a resultados y una **resiliencia de acero**. Mi enfoque está en construir soluciones backend robustas que no solo funcionen técnicamente, sino que hagan que el negocio prospere. 
@@ -24,11 +26,13 @@ Soy una desarrolladora **Java** autodidacta con una mentalidad orientada a resul
 ![Vite](https://img.shields.io/badge/-Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 
 ---
-
 ### 📈 Mi actividad en GitHub
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=JohanaMDev&show_icons=true&theme=tokyonight&count_private=true" alt="Stats de Johana" />
-</p>
+
+[![GitHub Activity Graph](https://activity-graph.herokuapp.com/graph?username=JohanaMDev&theme=tokyonight)](https://git.io/praveenscience)
+
+| ![Github stats](https://github-readme-stats.vercel.app/api?username=JohanaMDev&show_icons=true&theme=tokyonight) | ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=JohanaMDev&theme=tokyonight) |
+| --- | --- |
+| ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=JohanaMDev&theme=tokyonight) | ![Github Stars](https://github-readme-stats.vercel.app/api?username=JohanaMDev&show_icons=true&locale=en&count_private=true&hide_rank=true&custom_title=My%20GitHub%20Stats&disable_animations=true&theme=tokyonight) |
 
 ---
 
